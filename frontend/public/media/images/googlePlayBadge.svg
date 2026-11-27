@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 42" width="140" height="42">
+  <rect width="140" height="42" rx="6" fill="#000"/>
+  <path d="M18 13l9 8-9 8V13z" fill="#4285f4"/>
+  <path d="M27 21l4-4-13-8 9 12z" fill="#ea4335"/>
+  <path d="M27 21l-9 12 13-8-4-4z" fill="#34a853"/>
+  <path d="M27 21l4-4 3 2.5a2 2 0 0 1 0 3l-3 2.5-4-4z" fill="#fbbc05"/>
+  <text x="78" y="18" font-family="system-ui, sans-serif" font-size="8" fill="#fff" text-anchor="middle">GET IT ON</text>
+  <text x="82" y="30" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">Google Play</text>
+</svg>
